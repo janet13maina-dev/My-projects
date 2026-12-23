@@ -264,3 +264,345 @@ dashboard-tabs button:first-child{
     var(--bg-card);
      min-height: 165px;
 }
+
+.balance-card h2{
+    color: var(--text-secondary);
+    margin-top: 20px;
+    margin-left: 10px;
+
+}
+
+.balance-card .amount{
+    margin-left: 10px;
+    font-size: 35px;
+    font-weight: 600;
+    margin-top: 20px;
+    letter-spacing: -1px;
+
+}
+
+.balance-card span{
+    margin-left: 10px;
+    color: var(--text-muted);
+    font-size: 12px
+
+}
+
+/*TRANSACTIONS CARD*/
+.transactions-card{
+    grid-column: span 1;
+    grid-row: span 2;
+
+}
+
+.transactions-card button{
+    background: linear-gradient(
+        90deg,
+        var(--accent),
+        #b8479a7f,
+        rgba(41, 3, 31, 0.28)
+    );
+    color: white;
+    border: none;
+    border-radius: 30px;
+
+    padding: 11px 22px;
+    cursor: pointer;
+
+    transition: var(--transition);
+}    
+
+.transaction-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+     padding-bottom: 13px;
+     border-bottom: 1px solid var(--border);
+
+}
+
+/*go back to html and insert these
+.transaction-details h2{
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.transaction-details p{
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.transaction-amount{
+    font-size: 13px;
+    font-weight: 600;
+
+}
+
+.transaction-amount.expense{
+    color: var(--danger);
+  
+}
+    
+.transaction-amount.income{
+    color: var(--success)
+
+} 
+
+
+/*SPENDING CARD*/
+.spending-card{
+    min-height: 190px;
+
+}
+
+.spending-card button{
+    background: var(--bg-sidebar);
+    color: white;
+    border: none;
+    border-radius: 30px;
+
+    padding: 11px 22px;
+    cursor: pointer;
+
+    transition: var(--transition);
+}
+
+.spending-card button:hover{
+    background: linear-gradient(
+        90deg,
+        var(--accent),
+        #b8479a7f,
+        rgba(41, 3, 31, 0.28)
+    );
+}
+
+.spending-chart{
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.spending-categories{
+    color: var(--text-secondary);
+    font-size: 12px;
+
+}
+
+/*INSIGHTS CARD*/
+.insights-card{
+    background: radial-gradient(
+        elipse-bottom,
+        rgba(189, 134, 174, 0.24),
+        transparent 65%
+    ),
+    var(--bg-card);
+     text-align: center;
+     min-height: 190px;
+
+}
+
+.insights-card p{
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin: 18px 0;
+}
+
+
+.insights-card button{
+    background: linear-gradient(
+        110deg,
+        var(--accent-dark),
+        var(--accent)
+    );
+    color: white;
+    border: none;
+    border-radius: 30px;
+
+    padding: 11px 22px;
+    cursor: pointer;
+
+    transition: var(--transition);
+
+}
+
+.insights-card button:hover{
+    transform: translateY(-2px);
+    filter: brightness(1.15);
+
+}
+
+
+/*ANALYTICS SECTION*/
+.analytics-card{
+    margin-top:18px;
+    min-height: 300px;
+
+}
+
+.analytics-card select{
+    background: var(--bg-sidebar);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    padding: 9px 15px;
+    cursor: pointer;
+
+}
+
+.chart-container{
+    width: 100%;
+    min-height: 210px;
+
+}
+
+/*BUDGET SECTION*/
+.budget-card{
+    margin-top: 18px;
+    min-height: 150px;
+
+}
+
+.budget-card button{
+    background: var(--bg-sidebar);
+    color: white;
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    height: 40px;
+    padding: 9px 15px;
+    cursor: pointer;
+    margin-top: -5px;
+
+    transition: var(--transition);
+}   
+
+.budget-card button:hover{
+    background: linear-gradient(
+        90deg,
+        var(--accent),
+        #b8479a7f,
+        rgba(41, 3, 31, 0.28)
+    );
+}
+
+.budget-card h2{
+    margin-bottom: 20px;
+
+}
+
+.budget-list{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+/*RESPONSIVE DESIGNS*/
+/*TABLETS*/
+@media(max-width: 1000px){
+    .sidebar{
+        width: 200px;
+
+    }
+
+    .overview-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .transactions-card{
+        grid-column: span 2;
+        grid-row: auto;
+    }
+}
+
+/*MOBILE DEVICES*/
+@media(max-width: 650px){
+    .app-container{
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .sidebar{
+        width: 100%;
+        padding: 15px;
+
+    }
+
+    .logo{
+        margin-bottom: 15px;
+
+    }
+
+    .navigation ul{
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .navigation a,
+    .sidebar-bottom a{
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    .sidebar-bottom{
+        margin-top: 12px;
+        flex-direction: row;
+    }
+
+    .main-content{
+        padding: 10px 0;
+
+    }
+
+    .topbar{
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 22px;
+
+    }
+
+    .welcome h1{
+        font-size: 23px;
+
+    }
+
+    .overview-grid{
+        grid-template-columns: 1fr;
+
+    }
+
+    .transactions-card{
+        grid-column: auto;
+    }
+
+    .dashboard-tabs{
+        overflow-x: auto;
+
+    }
+
+    .dashboard-tabs button{
+        white-space: nowrap;
+
+    }
+
+    .balance-card .amount{
+        font-size: 29px;
+
+    }
+
+    .card{
+        padding: 18px;
+    }
+}
+
+
+/* ACCESSIBILITY*/
+button:focus-visible,
+a:focus-visible,
+select:focus-visible{
+    outline: 2px solid var(--accent-light);
+    outline-offset: 3px;
+
+}
