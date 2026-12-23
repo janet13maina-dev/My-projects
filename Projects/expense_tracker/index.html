@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="app-container">
+        <!SIDEBAR>
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>logo</h2>
+            </div>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#transactions">Transactions</a></li>
+                    <li><a href="#budgets">Budgets</a></li>
+                    <li><a href="#analytics">Analytics</a></li>
+                    <li><a href="#savings">Savings</a></li>
+                </ul>
+            </nav>
+            
+            <div class="sidebar-bottom">
+                <a href="#settings">Settings</a>
+                <a href="#help">Support</a>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>&copy; 2026 Expense Tracker</p>
+            </div>
+        </aside>
+
+
+<!MAIN CONTENT>
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="topbar">
+                <div class="welcome">
+                    <h1>Welcome back, Janet!</h1>
+                    <p>Here's your monthly expense overview:</p>
+                </div>
+
+                <div class="user-profile">
+                    <button class="notification-btn" aria-label="Notifications">
+                        <span class="notification-icon">🔔</span>
+                        <span class="notification-count">3</span>
+                        
+                    </button>
+
+                    <span class="user-name">My Account</span>
+                </div>
+            </header>
+
+
+            <!DASHBOARD>            
+
+            <section id="dashboard" Class="dashboard">
+
+                <!--DASHBOARD FILTERS-->
+                <div class="dashboard-tabs">
+                    <button type="button">Overview</button>
+                    <button type="button">Income</button>
+                    <button type="button">Expenses</button>
+                </div>
+
+                <!--OVERVIEW GRID   -->
+                <div class="overview-grid">
+                    
+                    <!--TOTAL BALANCE CARD-->
+                    <article class="card balance-card">
+                        <h2>Total Balance</h2>
+                        <p class="amount">$5,000</p>
+
+                        <span>Available balance</span>
+                    </article>
+
+                    <!--TRANSACTION CARD-->
+                    <article id="transactions" class="card transactions">
+                        <div class="card-header">
+                            <h2>Recent Transactions</h2>
+                            <button type="button">View All</button>
+                        </div>
+
+                        <div class="transaction-list">
+                            <!-- Transaction items will be dynamically inserted here -->
+                        </div>
+                    </article>
+
+                    <!--SPENDING CARD-->
+                    <article class="card spending-card">
+                        <div class="card-header">
+                            <h2>Spending Breakdown</h2>
+                            <button type="button">View Details</button>
+                        </div>
+
+                        <div class="spending-chart">
+                            <!-- Chart will be dynamically inserted here -->
+                        </div>
+
+                        <div class="spending-categories">
+                            <!-- Spending categories will be dynamically inserted here -->
+                        </div>
+
+                    </article>  
+
+                    <!--INSIGHTS SECTION-->
+                    <article class="card insights-card">
+
+                        <div class="card-header">
+
+                            <h2>Financial Insights</h2>
+
+                            <p>Understand your spending habits and make better financial decisions.</p>
+
+                            <button type="button">Explore insigts</button>
+                        </div>
+
+                    </article>
+
+                    
+                    <!--ANALYTICS SECTION-->
+                    <section id="analytics" class="analytics-card card">
+
+                        <div class="card-header">
+                            <h2>Financial Overview</h2>
+
+                            <select aria-label="Select reporting period">
+                                <option value="week">1 Week</option>
+                                <option value="month">1 Month</option>
+                                <option value="six-months">6 Months</option>
+                                <option value="year">1 Year</option>
+                            </select>
+                        </div>
+
+                        <div class="chart-container">
+                            <!--income and expense chart go here -->
+                        </div>
+
+                    </section>
+
+                    <!--BUDGET SECTION-->
+                    <section id="budgets" class="budget-card card">
+
+                        <div class="card-header">
+                            <h2>Budget Overview</h2>
+                            <button type="button">View All</button>
+                        </div>
+
+                        <div class="budget-list">
+                            <!-- Budget items will be dynamically inserted here -->
+                        </div>
+                        
+                </div>
+                
+            </section>
+        </main>
+
+    <script src="app.js"></script>
+    <script src="data.js"></script>
+    </div>
+</body>
+</html>
