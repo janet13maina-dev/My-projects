@@ -1,0 +1,13 @@
+#heart pattern with python
+for row in range(6):
+    for col in range(7):
+        if ( (row == 0 and col % 3 != 0) or #if row is 0 and col is not divisible by 3
+             (row == 1  and col % 3== 0) or #if row is 1 and col is divisible by 3
+             (row - col == 2)or #if row - col is 2
+             (row + col == 8)) : # if row +col is 8
+             print('*', end=" ")
+        else:
+            print(" ", end=" ")
+
+    print()         
+             
