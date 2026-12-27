@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow | Dashboard</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!--Sidebar-->
+        <aside class="sidebar">
+            <h2 class="logo">FocusFlow</h2>
+
+            <nav>
+                <a href="/" class="active">Dashboard</a>
+                <a href="#">My Tasks</a>
+                <a href="#">Habits</a>
+                <a href="#">Analytics</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Stay focused, keep growing.</p>
+            </div>
+        </aside>
+
+        <!--Main content-->
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Dashboard</h2>
+                <div class="profile">
+                    <span>Welcome back, Janet!</span>
+                </div>
+            </header>
+
+            <section class="welcome">
+                <h1>Good Morning! 👋</h1>
+                <p>Here's an overview of your productivity.</p>
+
+            </section>
+
+            <!--Summary cards-->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <p class="stat-number">12</p>
+
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <p class="stat-number">8</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <p class="stat-number">4</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Habit Streak</h3>
+                    <p class="stat-number">5 days</p>
+                </div>
+
+
+            </section>
+
+            <!--Today's tasks-->
+            
+            <section class="content-section">
+
+                <h2>Today's Tasks</h2>
+
+                <div class="task-input-container">
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="Enter a new task..."
+                    >
+
+                    <button id="add-task">Add Task</button>
+                </div>
+
+                <div id="task-list">
+
+                    <div class="task-item">
+                        <span>Study Python</span>
+                        <button class="complete-task">Complete</button>
+                        <button class="delete-task">Delete</button>
+                    </div>
+
+                    <div class="task-item">
+                        <span>Practise JavaScript</span>
+                        <button class="complete-task">Complete</button>
+                        <button class="delete-task">Delete</button>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
